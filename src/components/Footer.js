@@ -43,7 +43,7 @@ export default function Footer({ variant = 'full' }) {
                 <a href="https://www.linkedin.com/company/rr-solutions-india" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on LinkedIn">
                   <i className="fa-brands fa-linkedin-in" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.instagram.com/rrsolutionsofficial/" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on Instagram">
+                <a href="https://www.instagram.com/rrsolutionsofficials/" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on Instagram">
                   <i className="fa-brands fa-instagram" aria-hidden="true"></i>
                 </a>
                 <a href="https://www.facebook.com/people/RR-Solutions/61592745657174/" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on Facebook">
@@ -87,14 +87,14 @@ export default function Footer({ variant = 'full' }) {
           </div>
           <div className="col-6 col-lg-3">
             <h3>Get in touch</h3>
-            <a href="mailto:info.rrsolutionsofficial@gmail.com">info.rrsolutionsofficial@gmail.com</a>
-            <a href="tel:+9198233726865">+91 98233 726865</a>
-            <span>Hyderabad, India</span>
+            <a href="mailto:contact@rrsolutionsofficials.in">contact@rrsolutionsofficials.in</a>
+            <a href="tel:+919823372685">+91 98233 72685</a>
+            <span>Maharashtra, India</span>
             <div className="social-links" aria-label="RR Solutions social links">
               <a href="https://www.linkedin.com/company/rr-solutions-india" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on LinkedIn">
                 <i className="fa-brands fa-linkedin-in" aria-hidden="true"></i>
               </a>
-              <a href="https://www.instagram.com/rrsolutionsofficial/" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on Instagram">
+              <a href="https://www.instagram.com/rrsolutionsofficials/" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on Instagram">
                 <i className="fa-brands fa-instagram" aria-hidden="true"></i>
               </a>
               <a href="https://www.facebook.com/people/RR-Solutions/61592745657174/" target="_blank" rel="me noopener noreferrer" aria-label="RR Solutions on Facebook">

@@ -28,7 +28,7 @@ export default function NotFound() {
           <p className="lead mx-auto mt-3">The link may be out of date, or the page may have moved. Let&apos;s get you back to the right place.</p>
           <div className="d-flex flex-wrap justify-content-center gap-3 mt-4">
             <Link className="btn btn-primary" href="/">Back to home</Link>
-            <a className="btn btn-link" href="mailto:info.rrsolutionsofficial@gmail.com">Contact us</a>
+            <a className="btn btn-link" href="mailto:contact@rrsolutionsofficials.in">Contact us</a>
           </div>
         </div>
       </main>

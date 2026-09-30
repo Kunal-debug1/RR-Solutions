@@ -34,25 +34,28 @@ export default function Navbar({ activeSection = '' }) {
         <div className={`collapse navbar-collapse${open ? ' show' : ''}`} id="mainNav">
           <ul className="navbar-nav ms-auto align-items-lg-center">
             <li className="nav-item">
-              <Link className={`nav-link${activeSection === 'home' ? ' active' : ''}`} href="/">Home</Link>
+              <Link className={`nav-link${activeSection === 'home' ? ' active' : ''}`} href="/" onClick={() => setOpen(false)}>Home</Link>
             </li>
             <li className="nav-item">
-              <Link className={`nav-link${activeSection === 'services' ? ' active' : ''}`} href="/#services">Services</Link>
+              <Link className={`nav-link${activeSection === 'services' ? ' active' : ''}`} href="/#services" onClick={() => setOpen(false)}>Services</Link>
             </li>
             <li className="nav-item">
-              <Link className={`nav-link${activeSection === 'process' ? ' active' : ''}`} href="/#process">Process</Link>
+              <Link className={`nav-link${activeSection === 'process' ? ' active' : ''}`} href="/#process" onClick={() => setOpen(false)}>Process</Link>
             </li>
             <li className="nav-item">
-              <Link className={`nav-link${activeSection === 'industries' ? ' active' : ''}`} href="/#industries">Industries</Link>
+              <Link className={`nav-link${activeSection === 'industries' ? ' active' : ''}`} href="/#industries" onClick={() => setOpen(false)}>Industries</Link>
             </li>
             <li className="nav-item">
-              <Link className={`nav-link${activeSection === 'blog' ? ' active' : ''}`} href="/blog">Insights</Link>
+              <Link className="nav-link" href="/#projects" onClick={() => setOpen(false)}>Projects</Link>
             </li>
             <li className="nav-item">
-              <Link className={`nav-link${activeSection === 'about' ? ' active' : ''}`} href="/#about">About</Link>
+              <Link className={`nav-link${activeSection === 'blog' ? ' active' : ''}`} href="/blog" onClick={() => setOpen(false)}>Insights</Link>
+            </li>
+            <li className="nav-item">
+              <Link className={`nav-link${activeSection === 'about' ? ' active' : ''}`} href="/#about" onClick={() => setOpen(false)}>About</Link>
             </li>
             <li className="nav-item ms-lg-3">
-              <Link className="btn btn-primary btn-sm" href="/#contact">
+              <Link className="btn btn-primary btn-sm" href="/#contact" onClick={() => setOpen(false)}>
                 Start a project <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </Link>
             </li>

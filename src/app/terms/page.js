@@ -39,7 +39,7 @@ export default function TermsPage() {
           <h2>Availability and changes</h2>
           <p>We may update, suspend, or remove website content without notice. We aim to keep the website accurate and available, but do not guarantee uninterrupted or error-free operation.</p>
           <h2>Contact</h2>
-          <p>Questions about these terms can be sent to <a href="mailto:info.rrsolutionsofficial@gmail.com">info.rrsolutionsofficial@gmail.com</a>.</p>
+          <p>Questions about these terms can be sent to <a href="mailto:contact@rrsolutionsofficials.in">contact@rrsolutionsofficials.in</a>.</p>
         </article>
       </main>
       <Footer variant="minimal" />

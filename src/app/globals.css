@@ -110,6 +110,52 @@ main:focus { outline: 0; }
 .text-link { font-weight: 800; color: var(--blue); font-size: .9rem; }
 .text-link i { margin-left: .35rem; }
 
+/* ───── Portfolio ───── */
+.projects-section { background: #f7faff; }
+.project-card {
+  min-height: 250px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+  box-shadow: 0 8px 24px rgba(6,26,53,.04);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.project-card:hover { transform: translateY(-4px); border-color: #b6d5fb; box-shadow: 0 16px 34px rgba(6,26,53,.09); }
+.project-card-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; background: var(--sky); color: var(--blue); }
+.project-card h3 { font-size: 1.25rem; margin: 0; }
+.project-card-copy p { color: var(--muted); font-size: .9rem; line-height: 1.65; margin: .65rem 0 0; }
+.project-card-link { color: var(--blue-deep); font-size: .88rem; font-weight: 800; }
+.project-card-link i { margin-left: .35rem; }
+
+/* ───── WhatsApp action ───── */
+.whatsapp-button {
+  position: fixed;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 1030;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 52px;
+  padding: .75rem 1.1rem;
+  border-radius: 999px;
+  color: #fff;
+  background: #128c55;
+  box-shadow: 0 8px 24px rgba(6,26,53,.22);
+  font-size: .9rem;
+  font-weight: 800;
+}
+.whatsapp-button:hover { color: #fff; background: #0c7546; transform: translateY(-2px); }
+.whatsapp-button i { font-size: 1.4rem; }
+
 /* ───── Section Utilities ───── */
 .section-pad { padding: 6.5rem 0; }
 .eyebrow {
@@ -671,6 +717,8 @@ footer a, .service-contact a { overflow-wrap: anywhere; }
   .footer-brand .brand-name { font-size: 1.08rem; }
   .topbar .container { justify-content: center !important; text-align: center; }
   .topbar .container > a { overflow-wrap: anywhere; }
+  .whatsapp-button { right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); min-height: 48px; padding: .65rem .9rem; font-size: .82rem; }
+  .project-card { min-height: 220px; }
 }
 
 @media (max-width: 420px) {

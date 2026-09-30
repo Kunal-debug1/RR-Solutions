@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-const RECIPIENT = 'info.rrsolutionsofficial@gmail.com';
+const RECIPIENT = 'contact@rrsolutionsofficials.in';
 
 export default function ContactForm() {
   const [status, setStatus] = useState('');

@@ -29,7 +29,7 @@ export const services = [
       { icon: 'fa-handshake', text: 'Launch and support guidance' },
     ],
     copySections: [
-      { title: 'Built around the way customers choose', body: 'A business website should answer the questions a potential customer has before they need to ask them: what you do, who you help, why you are credible, and what happens next. We structure service pages, calls to action and supporting content around that decision journey. The result is a clearer digital first impression for customers in Hyderabad, across India and beyond.' },
+      { title: 'Built around the way customers choose', body: 'A business website should answer the questions a potential customer has before they need to ask them: what you do, who you help, why you are credible, and what happens next. We structure service pages, calls to action and supporting content around that decision journey. The result is a clearer digital first impression for customers in Maharashtra, across India and beyond.' },
       { title: 'Designed to be found and understood', body: 'Search visibility starts with useful information and clean implementation. Our website development work includes logical heading structure, unique metadata, descriptive links and a mobile-friendly experience. These elements support organic discovery while keeping the experience straightforward for the person on the page.' },
       { title: 'Ready for the next stage of growth', body: 'Your website needs to keep working after launch. We build flexible page structures that can accommodate new services, campaigns, content and integrations. If your workflow also needs software, AI automation or ongoing support, RR Solutions can help connect those efforts into one practical digital foundation.' },
     ],

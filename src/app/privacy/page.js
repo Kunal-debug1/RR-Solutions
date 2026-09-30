@@ -37,7 +37,7 @@ export default function PrivacyPage() {
           <h2>Cookies and tracking</h2>
           <p>The website does not include advertising pixels, analytics scripts, account logins, or a consent-management platform. Your hosting provider or the external services listed above may still process limited technical data necessary to deliver their services.</p>
           <h2>How to contact us</h2>
-          <p>For a privacy question or a request about information you have sent to RR Solutions, email <a href="mailto:info.rrsolutionsofficial@gmail.com">info.rrsolutionsofficial@gmail.com</a>.</p>
+          <p>For a privacy question or a request about information you have sent to RR Solutions, email <a href="mailto:contact@rrsolutionsofficials.in">contact@rrsolutionsofficials.in</a>.</p>
           <h2>Updates to this notice</h2>
           <p>We may update this notice when our website or information practices change. The date above indicates the latest revision.</p>
         </article>

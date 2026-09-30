@@ -1,7 +1,7 @@
 /* TEAM */
 Company: RR Solutions
-Location: Hyderabad, India
-Contact: info.rrsolutionsofficial@gmail.com
+Location: Maharashtra, India
+Contact: contact@rrsolutionsofficials.in
 
 /* SITE */
 Standards: HTML, CSS, JavaScript

@@ -3,6 +3,16 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import './globals.css';
 
+function WhatsAppButton() {
+  const message = encodeURIComponent('Hi RR Solutions, I would like to discuss a project.');
+  return (
+    <a className="whatsapp-button" href={`https://wa.me/919823372685?text=${message}`} target="_blank" rel="noopener noreferrer" aria-label="Chat with RR Solutions on WhatsApp">
+      <i className="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      <span>Chat on WhatsApp</span>
+    </a>
+  );
+}
+
 const dmSans = DM_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
@@ -44,14 +54,14 @@ const orgJsonLd = {
       url: 'https://rrsolutionsofficials.in/',
       logo: 'https://rrsolutionsofficials.in/assets/images/rr-solutions-logo.webp',
       image: 'https://rrsolutionsofficials.in/assets/images/rr-solutions-social.jpg',
-      description: 'Website development, custom software and AI automation for growing businesses in India.',
-      email: 'info.rrsolutionsofficial@gmail.com',
-      telephone: '+91-98233-726865',
-      address: { '@type': 'PostalAddress', addressLocality: 'Hyderabad', addressCountry: 'IN' },
-      areaServed: ['Hyderabad', 'Pune', 'Mumbai', 'Bangalore', 'Delhi', 'Chennai', 'India'],
+      description: 'Maharashtra, India-based website development, custom software, and AI automation for growing businesses.',
+      email: 'contact@rrsolutionsofficials.in',
+      telephone: '+91-98233-72685',
+      address: { '@type': 'PostalAddress', addressRegion: 'Maharashtra', addressCountry: 'IN' },
+      areaServed: ['Maharashtra', 'India'],
       sameAs: [
         'https://www.linkedin.com/company/rr-solutions-india',
-        'https://www.instagram.com/rrsolutionsofficial/',
+        'https://www.instagram.com/rrsolutionsofficials/',
         'https://www.facebook.com/people/RR-Solutions/61592745657174/',
       ],
       hasOfferCatalog: {
@@ -89,6 +99,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );

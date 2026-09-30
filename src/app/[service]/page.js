@@ -65,7 +65,7 @@ export default async function ServicePage({ params }) {
         description: svc.description,
         url: svc.canonical,
         provider: { '@id': 'https://rrsolutionsofficials.in/#organization' },
-        areaServed: ['Hyderabad', 'Pune', 'Mumbai', 'Bangalore', 'Delhi', 'Chennai', 'India'],
+        areaServed: ['Maharashtra', 'India'],
         serviceType: svc.serviceType,
       },
       {
@@ -183,7 +183,7 @@ export default async function ServicePage({ params }) {
               <div className="col-lg-4">
                 <span className="eyebrow"><span></span> How we help</span>
                 <h2>Technology that supports the way you <em>grow.</em></h2>
-                <p className="text-secondary mt-3">RR Solutions serves small businesses, startups and established teams in Hyderabad and across India with practical digital systems.</p>
+                <p className="text-secondary mt-3">RR Solutions serves small businesses, startups and established teams in Maharashtra and across India with practical digital systems.</p>
               </div>
               <div className="col-lg-7 offset-lg-1">
                 {svc.copySections.map((s) => (
@@ -244,13 +244,13 @@ export default async function ServicePage({ params }) {
               </div>
               <div className="col-lg-4 offset-lg-1">
                 <div className="service-contact">
-                  <a href="mailto:info.rrsolutionsofficial@gmail.com">
-                    <i className="fa-solid fa-envelope" aria-hidden="true"></i> info.rrsolutionsofficial@gmail.com
+                  <a href="mailto:contact@rrsolutionsofficials.in">
+                    <i className="fa-solid fa-envelope" aria-hidden="true"></i> contact@rrsolutionsofficials.in
                   </a>
-                  <a href="tel:+9198233726865">
-                    <i className="fa-solid fa-phone" aria-hidden="true"></i> +91 98233 726865
+                  <a href="tel:+919823372685">
+                    <i className="fa-solid fa-phone" aria-hidden="true"></i> +91 98233 72685
                   </a>
-                  <a className="btn btn-primary mt-3 w-100" href="mailto:info.rrsolutionsofficial@gmail.com?subject=Free%20Consultation%20Request">
+                  <a className="btn btn-primary mt-3 w-100" href="mailto:contact@rrsolutionsofficials.in?subject=Free%20Consultation%20Request">
                     Request consultation <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>
                   </a>
                 </div>

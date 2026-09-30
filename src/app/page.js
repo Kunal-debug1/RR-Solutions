@@ -7,22 +7,22 @@ import BackToTop from '@/components/BackToTop';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata = {
-  title: 'AI Automation & Web Development Company | RR Solutions',
-  description: 'RR Solutions delivers website development, custom software and AI automation for growing Indian businesses. Discuss your project today.',
+  title: 'Web Development & AI Automation in Maharashtra, India | RR Solutions',
+  description: 'RR Solutions builds websites, custom software, CRM systems, and AI automations for businesses in Maharashtra and across India. Start a project conversation.',
   alternates: { canonical: 'https://rrsolutionsofficials.in/' },
   openGraph: {
     type: 'website',
     siteName: 'RR Solutions',
     locale: 'en_IN',
-    title: 'AI Automation & Web Development Company | RR Solutions',
-    description: 'Website development, custom software and AI automation for growing businesses across India.',
+    title: 'Web Development & AI Automation in Maharashtra, India | RR Solutions',
+    description: 'Website development, custom software, CRM systems, and AI automation for businesses in Maharashtra and across India.',
     url: 'https://rrsolutionsofficials.in/',
     images: [{ url: 'https://rrsolutionsofficials.in/assets/images/rr-solutions-social.jpg' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Automation & Web Development Company | RR Solutions',
-    description: 'Website development, custom software and AI automation for growing businesses across India.',
+    title: 'Web Development & AI Automation in Maharashtra, India | RR Solutions',
+    description: 'Website development, custom software, CRM systems, and AI automation for businesses in Maharashtra and across India.',
     images: ['https://rrsolutionsofficials.in/assets/images/rr-solutions-social.jpg'],
   },
   robots: 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1',
@@ -80,6 +80,39 @@ const industries = [
   { icon: 'fa-store', name: 'Retail' },
   { icon: 'fa-industry', name: 'Manufacturing' },
   { icon: 'fa-plus', name: 'And more' },
+];
+
+const projects = [
+  {
+    name: 'Restaurant Ordering System',
+    description: 'An online restaurant ordering system for a Chinese fast-food business.',
+    href: 'https://50-50-chinese-fast-food.vercel.app/',
+    label: 'Explore project',
+  },
+  {
+    name: 'Vakson Consultancy Services CRM',
+    description: 'A CRM project created for Vakson Consultancy Services.',
+    href: 'https://follow-up-system-1.onrender.com/',
+    label: 'Explore project',
+  },
+  {
+    name: 'Personal Finance Management System',
+    description: 'A system for personal finance management.',
+    href: 'https://kunalgaikwad2023.pythonanywhere.com/',
+    label: 'Explore project',
+  },
+  {
+    name: 'Resolyze — AI Resume Analyzer',
+    description: 'An AI-powered resume analyzer built with Python, Streamlit, and Ollama. It reviews PDF resumes with ATS scoring, skill and keyword analysis, improvement suggestions, career recommendations, and downloadable reports.',
+    href: 'https://resolyze.streamlit.app/',
+    label: 'Explore project',
+  },
+  {
+    name: 'QRNexa',
+    description: 'A fast QR code generator with a Python command-line tool, a FastAPI backend, and a browser-based interface built with HTML, CSS, and JavaScript.',
+    href: 'https://qrnexa.onrender.com',
+    label: 'Explore project',
+  },
 ];
 
 export default function HomePage() {
@@ -263,6 +296,35 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* ── Selected projects ── */}
+        <section className="projects-section section-pad" id="projects">
+          <div className="container">
+            <div className="section-heading row align-items-end mb-5">
+              <div className="col-lg-7">
+                <span className="eyebrow"><span></span> Selected projects</span>
+                <h2>Work you can <em>explore.</em></h2>
+              </div>
+              <div className="col-lg-4 offset-lg-1">
+                <p>Digital products built to solve practical needs, from client follow-ups to AI-powered resume feedback.</p>
+              </div>
+            </div>
+            <div className="row g-4">
+              {projects.map((project) => (
+                <div className="col-md-6 col-lg-4" key={project.href}>
+                  <a className="project-card" href={project.href} target="_blank" rel="noopener noreferrer">
+                    <span className="project-card-icon"><i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                    <div className="project-card-copy">
+                      <h3>{project.name}</h3>
+                      <p>{project.description}</p>
+                    </div>
+                    <span className="project-card-link">{project.label} <i className="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ── About ── */}
         <section className="about-slice section-pad" id="about">
           <div className="container">
@@ -286,7 +348,7 @@ export default function HomePage() {
               <div className="col-lg-5 offset-lg-1">
                 <span className="eyebrow"><span></span> Built with purpose</span>
                 <h2>Technology should feel like an <em>advantage.</em></h2>
-                <p>RR Solutions is an early-stage technology company based in Hyderabad, founded on a simple belief: businesses of every size deserve technology that helps them compete and grow.</p>
+                <p>RR Solutions is an early-stage technology company based in Maharashtra, India, founded on a simple belief: businesses of every size deserve technology that helps them compete and grow.</p>
                 <p>We skip generic templates and build around how your business actually works - with the personal attention to stay involved long after launch day.</p>
                 <Link className="text-link" href="#contact">
                   Meet your technology partner <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>

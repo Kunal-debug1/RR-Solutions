@@ -6,10 +6,10 @@ export default function Topbar() {
       <div className="container d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
         <span>
           <i className="fa-solid fa-location-dot" aria-hidden="true"></i>
-          {' '}Hyderabad, India &middot; Serving businesses worldwide
+          {' '}Maharashtra, India &middot; Serving businesses worldwide
         </span>
-        <Link href="mailto:info.rrsolutionsofficial@gmail.com">
-          info.rrsolutionsofficial@gmail.com
+        <Link href="mailto:contact@rrsolutionsofficials.in">
+          contact@rrsolutionsofficials.in
         </Link>
       </div>
     </div>

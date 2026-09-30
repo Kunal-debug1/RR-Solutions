@@ -1,6 +1,6 @@
 # RR Solutions
 
-> RR Solutions is a Hyderabad, India-based technology company that provides website development, custom software development, mobile app development, AI automation, API development, CRM development, ERP development, cloud solutions, UI/UX design, e-commerce development, digital marketing, and support and maintenance.
+> RR Solutions is a Maharashtra, India-based technology company that provides website development, custom software development, mobile app development, AI automation, API development, CRM development, ERP development, cloud solutions, UI/UX design, e-commerce development, digital marketing, and support and maintenance.
 
 ## Primary pages
 
@@ -17,9 +17,9 @@
 
 ## Contact
 
-- Email: info.rrsolutionsofficial@gmail.com
-- Phone: +91 98233 726865
-- Location: Hyderabad, India
+- Email: contact@rrsolutionsofficials.in
+- Phone: +91 98233 72685
+- Location: Maharashtra, India
 
 ## Editorial guidance
 
