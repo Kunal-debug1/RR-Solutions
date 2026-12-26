@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import BrandMark from '@/components/BrandMark';
 
 export default function Navbar({ activeSection = '' }) {
   const [open, setOpen] = useState(false);
@@ -11,14 +11,7 @@ export default function Navbar({ activeSection = '' }) {
     <nav className="navbar navbar-expand-lg bg-white sticky-top" aria-label="Main navigation">
       <div className="container">
         <Link className="navbar-brand" href="/">
-          <Image
-            src="/assets/images/rr-solutions-logo.webp"
-            alt="RR Solutions"
-            width={58}
-            height={58}
-            decoding="async"
-            priority
-          />
+          <BrandMark />
           <span className="brand-name"><span>RR</span> Solutions</span>
         </Link>
         <button

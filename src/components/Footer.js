@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import BrandMark from '@/components/BrandMark';
 
 // variant: 'full' (homepage) | 'simple' (service/blog) | 'minimal' (legal/404)
 export default function Footer({ variant = 'full' }) {
@@ -64,18 +64,10 @@ export default function Footer({ variant = 'full' }) {
         <div className="row g-4 justify-content-between">
           <div className="col-lg-4">
             <Link className="footer-brand" href="/" aria-label="RR Solutions home">
-              <Image
-                src="/assets/images/rr-solution-logo-2.webp"
-                alt=""
-                width={58}
-                height={58}
-                loading="lazy"
-                decoding="async"
-              />
+              <BrandMark />
               <span className="brand-name"><span>RR</span> Solutions</span>
             </Link>
-            <p>Websites · Software · AI · Automation</p>
-            <p className="footer-tagline">We build solutions,<br /><em>you grow faster.</em></p>
+            <p className="footer-description">Websites, software and automation for growing businesses.</p>
           </div>
           <div className="col-6 col-lg-2">
             <h3>Explore</h3>

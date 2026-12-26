@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Image from 'next/image';
+import BrandMark from '@/components/BrandMark';
 import Footer from '@/components/Footer';
 
 export const metadata = {
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         <nav className="navbar bg-white" aria-label="Main navigation">
           <div className="container">
             <Link className="navbar-brand" href="/">
-              <Image src="/assets/images/rr-solutions-logo.webp" alt="RR Solutions" width={58} height={58} />
+              <BrandMark />
               <span className="brand-name"><span>RR</span> Solutions</span>
             </Link>
             <Link className="btn btn-primary btn-sm" href="/#contact">Start a project</Link>

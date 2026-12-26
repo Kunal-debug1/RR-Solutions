@@ -144,7 +144,7 @@ export default function HomePage() {
                   </Link>
                 </div>
                 <div className="hero-proof">
-                  <div className="avatar-stack">
+                  <div className="avatar-stack" aria-hidden="true">
                     <span>R</span><span>S</span><span>A</span>
                   </div>
                   <p><strong>Built for real businesses</strong><br />Strategy-first, not template-first.</p>
@@ -170,8 +170,8 @@ export default function HomePage() {
                     <span className="pulse-dot"></span>
                     <div><b>Automation active</b><span>Your operations, simplified</span></div>
                   </div>
-                  <div className="orbit orbit-one"></div>
-                  <div className="orbit orbit-two"></div>
+                  <div className="orbit orbit-one" aria-hidden="true"></div>
+                  <div className="orbit orbit-two" aria-hidden="true"></div>
                 </div>
               </div>
             </div>

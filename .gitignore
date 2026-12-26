@@ -9,6 +9,8 @@
 
 # next.js
 /.next/
+/.next-design-cache-backup/
+/out/
 
 
 # production

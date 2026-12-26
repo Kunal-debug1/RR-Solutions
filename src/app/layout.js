@@ -35,7 +35,6 @@ export const metadata = {
   metadataBase: new URL('https://rrsolutionsofficials.in'),
   icons: {
     icon: [
-      { url: '/favicon.svg', type: 'image/svg+xml' },
       { url: '/assets/icons/favicon-32.png', sizes: '32x32', type: 'image/png' },
     ],
     apple: '/assets/icons/icon-192.png',
@@ -52,7 +51,7 @@ const orgJsonLd = {
       name: 'RR Solutions',
       alternateName: 'RR Solutions India',
       url: 'https://rrsolutionsofficials.in/',
-      logo: 'https://rrsolutionsofficials.in/assets/images/rr-solutions-logo.webp',
+      logo: 'https://rrsolutionsofficials.in/assets/images/rr-solution-logo-2.webp',
       image: 'https://rrsolutionsofficials.in/assets/images/rr-solutions-social.jpg',
       description: 'Maharashtra, India-based website development, custom software, and AI automation for growing businesses.',
       email: 'contact@rrsolutionsofficials.in',
